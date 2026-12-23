@@ -1193,6 +1193,17 @@ def generate_reports(
     md_path = out_dir / "RELATORIO_DIAGNOSTICO.md"
     md_path.write_text("\n".join(lines), encoding="utf-8")
 
+    # Devolve a posse dos arquivos gerados ao usuário normal quando executado via sudo
+    sudo_uid = os.environ.get("SUDO_UID")
+    sudo_gid = os.environ.get("SUDO_GID")
+    if sudo_uid and sudo_gid and os.geteuid() == 0:
+        try:
+            uid, gid = int(sudo_uid), int(sudo_gid)
+            for p in (out_dir, json_path, md_path):
+                os.chown(p, uid, gid)
+        except (ValueError, OSError):
+            pass
+
     # Resumo enxuto para colar direto no chat com o mouse
     compact_lines = [
         "=== RESUMO DIAGNOSTICO EVDEV ===",
