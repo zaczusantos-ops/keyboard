@@ -6,8 +6,8 @@
 *Low-level zero-dependency Python 3 CLI for diagnosing electrical matrix short circuits and key chatter via Linux `evdev`*
 
 [![Python 3](https://img.shields.io/badge/Python_3-Stdlib_Only-38BDF8?style=for-the-badge&logo=python&logoColor=0B1020)](./diagnose_keyboard.py)
-[![Platform](https://img.shields.io/badge/Platform-Linux_evdev_%2F_ioctl-818CF8?style=for-the-badge&logo=linux&logoColor=white)](#architecture--arquitetura)
-[![Safety](https://img.shields.io/badge/Kernel_Safety-SIGALRM_%2B_EVIOCGKEY-F59E0B?style=for-the-badge)](#mecanismos-de-segurança--safety-mechanisms)
+[![Platform](https://img.shields.io/badge/Platform-Linux_evdev_%2F_ioctl-818CF8?style=for-the-badge&logo=linux&logoColor=white)](./diagnose_keyboard.py)
+[![Safety](https://img.shields.io/badge/Kernel_Safety-SIGALRM_%2B_EVIOCGKEY-F59E0B?style=for-the-badge)](#safety-mechanisms)
 [![Layouts](https://img.shields.io/badge/Layouts-ABNT2_%26_US-0B1020?style=for-the-badge)](#cli-options--opções-de-linha-de-comando)
 
 [🇧🇷 Português](#-português) · [🇺🇸 English](#-english)
